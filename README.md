@@ -428,3 +428,9 @@ builds on every push/PR to `main`.
 - **Device fleet.** Per-device API keys with rotation, rate limiting, and
   device registry are the documented next step; the dependency/middleware
   seam in `app/core/security.py` is where they plug in.
+
+## Community
+
+Questions, ideas, or want to follow along? Join the Discord:
+
+**[discord.gg/qtS7NvaZc2](https://discord.gg/qtS7NvaZc2)**
